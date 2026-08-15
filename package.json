@@ -1,0 +1,25 @@
+{
+  "name": "lgtm-x402",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI agent that buys premium LGTM images from lgtm.lol over x402",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dongri/lgtm-x402.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "agent": "node src/agent.js",
+    "probe": "node src/probe.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "@x402/core": "^2.21.0",
+    "@x402/evm": "^2.21.0",
+    "@x402/fetch": "^2.21.0",
+    "dotenv": "^17.0.0",
+    "viem": "^2.55.0",
+    "zod": "^4.4.3"
+  }
+}
